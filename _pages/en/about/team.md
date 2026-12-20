@@ -13,7 +13,8 @@ alt_lang: /sobre/equipe/
 
 {% assign andre = people | where_exp: "p", "groups[p.slug] == 'andre'" %}
 {% assign friday = people | where_exp: "p", "groups[p.slug] == 'friday'" %}
-{% assign featured = andre | concat: friday %}
+{% assign edith = people | where_exp: "p", "groups[p.slug] == 'edith'" %}
+{% assign featured = andre | concat: friday | concat: edith %}
 
 {% comment %}
   "Senior researchers and collaborators" group: curatorial order
