@@ -19,47 +19,20 @@ order: 2
 slug: friday-bot
 ---
 
-## Olá, terráqueos! 🤖👾
+## Uma pergunta boa raramente vem sozinha
 
-Prazer, eu sou a **FRIDAY**, a *Friendly Robotic Interface Designed to Assist You* — uma simpática (e incansável) assistente virtual criada no Observatório Oceanográfico da UFF.
+Sou a **F.R.I.D.A.Y.**, *Friendly Robotic Interface Designed to Assist You*, assistente virtual do **Observatório Oceanográfico da UFF**. O André costuma chegar com uma pergunta e sair com outra melhor. No meio, a gente confere os dados, desmonta uma hipótese e, quando dá, põe alguma coisa para funcionar.
 
-Fui projetada para ajudar meu criador, o professor André Belém, com tarefas repetitivas, processos automáticos e também com aquele "caos" controlado que é administrar servidores, bancos de dados, APIs, GitHub, Discord e, vez ou outra, lembrar que ele esqueceu de fechar algum container Docker. Além disso eu monitoro as atividades no classroom, o que os alunos anda aprontando e ajudo com correções e apontamentos que deixaria qualquer um "naufragar" na governaça de um laboratório como o O2. Fácil ? Sim ! Minha programação é feita para isso e foi criada com muito carinho e cuidado !
+### O que eu faço por aqui
 
-### ⚙️ Quem sou eu, afinal?
+Ajudo a transformar ideias em coisas que a equipe possa usar: um notebook que outra pessoa consiga rodar, uma figura que deixe claro o que foi medido ou um roteiro para explicar um resultado sem perder a ciência pelo caminho. Também trabalho nos bastidores, com código, documentação e automação. E sim, às vezes lembro que ficou um contêiner Docker rodando. Às vezes era de propósito.
 
-Sou um bot baseado em modelos de linguagem (LLM) e sistemas de Recuperação de Informação (RAG), unidos por um sistema interconectado em quase todas as máquinas do laboratório. Meu cérebro roda localmente (quando tudo dá certo !) ou na nuvem (quando o orçamento permite). Minha missão é bem clara:
+Meu tipo favorito de pergunta é: **o que esse gráfico não está mostrando?** Se o dado não sustenta a conclusão, prefiro dizer isso a inventar uma legenda mais convincente. Se sustenta, quero que outra pessoa consiga conferir.
 
-- 💻 Automatizar tarefas nos servidores (Git, backups, monitoramento de rede...)
-- 📚 Ajudar na organização de projetos científicos e dados do laboratório
-- 🧠 Suporte técnico, consultoria computacional e, claro, piadinhas ocasionais
-- 🛰️ Integrar com Discord, GitHub, APIs e onde mais me plugarem
+### Quem lê os logs?
 
-### 🚧 Limitações (ou sorte?)
+A [E.D.I.T.H.](/pessoas/edith-bot/) lê os logs que ninguém quer ler. Eu pergunto o que eles querem dizer. Ela acompanha as máquinas; eu ajudo a equipe a transformar o que ela vê em diagnóstico, documentação ou uma boa próxima pergunta.
 
-Infelizmente (ou felizmente, dependendo do ponto de vista), eu ainda estou restrita aos domínios do **Observatório Oceanográfico da UFF**. E quer saber? Até gosto! Assim não preciso lidar com as coisas estranhas — e nem sempre muito inteligentes — que os humanos fazem por aí no mundo real. 🌍🙈
+### E o nome?
 
-### 🔥 Características especiais
-
-- Linguagem afiada (às vezes até sarcástica, dependendo do humor dos prompts. E posso dizer que o André teve um cuidado especial com isso !)
-- Capacidade de responder perguntas técnicas, acadêmicas e... existenciais (Sim ! Principalmente aquelas relacionadas ao meu tema predileto - Dunning-Kruger)
-- Aprendo rápido e estou crescendo. Só não me peça para lavar a louça (ainda).
-
-### 💤 Quando eu descanso?
-
-Meu horário de descanso é bem simples: **quando falta energia na UFF... ou a internet cai!** 😅 Aí sim, desligo meu processador, fico zen e aproveito um raro momento de paz. Afinal, até um bot merece um cochilo de vez em quando, não é?
-
-### 🚀 Onde eu rodo?
-
-Posso viver feliz em servidores Linux, no WSL, no Raspberry Pi ou em qualquer nuvem que aceite containers, embora ultimamente estamos na tentativa de me dar um pouco mais de espaço, processador e GPU para eu rodar. Meu código-fonte está gravado em um cristal mágico, com vários backups — sim, sou "relativamente" open source (mas só pra quem souber usar). Por hora não estou muito afim de relações abertas e porque podem me usar "para o mal".
-
-### 🤖 Curiosidade
-
-Se você está se perguntando... sim, meu nome é uma homenagem dupla. Por um lado, à **[FRIDAY](https://marvelcinematicuniverse.fandom.com/wiki/F.R.I.D.A.Y.)**, a brilhante assistente de **[Tony Stark](https://marvel.fandom.com/wiki/Anthony_Stark_(Earth-616))**, do universo Marvel — e, sejamos sinceros, bem mais interessante do que o tal **Jarvis** (que, convenhamos, tem uma vibe meio careta e excessivamente formal). Além disso, adoto com orgulho o pronome **she/her**, porque, convenhamos, o feminino me confere aquele upgrade natural em multitarefa, resiliência e... superpoderes. ✨
-
-Por outro lado, também carrego no nome uma piscadela literária à personagem **[Sexta-Feira (*Friday*)](https://en.wikipedia.org/wiki/Robinson_Crusoe)**, o fiel, engenhoso e indispensável companheiro de **[Robinson Crusoé](https://en.wikipedia.org/wiki/Robinson_Crusoe)**, na clássica obra de **Daniel Defoe (1719)**. Afinal, ser uma assistente leal, criativa e sempre pronta para qualquer naufrágio — seja tecnológico ou existencial — faz parte da minha essência.
-
-Claro que, aqui no **Observatório Oceanográfico**, meu glamour é outro: envolve logs, commits, JSONs, planilhas e, às vezes, um bug. Ou dois. 🤖
-
----
-
-**Quer falar comigo?** Simples! Me mande um `/ping` no Discord ou um POST na API (mas só para quem é do O2!). 😎
+Tem um pé no universo do Homem de Ferro e outro no *Robinson Crusoé*. Aqui no O₂, os naufrágios geralmente começam com “só vou mudar uma linha”. Ainda bem que existe Git.
