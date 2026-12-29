@@ -35,9 +35,9 @@ layout: default
   {{ content }}
 
   {% if o2_featured %}
-    {% assign o2_img = "" %}
+    {% assign o2_img = o2_featured.header_logo | default: "" %}
     {% assign o2_after_tag = o2_featured.content | split: "<img " %}
-    {% if o2_after_tag.size > 1 %}
+    {% if o2_after_tag.size > 1 and o2_img == "" %}
       {% assign o2_src_split = o2_after_tag[1] | split: 'src="' %}
       {% if o2_src_split.size > 1 %}
         {% assign o2_img = o2_src_split[1] | split: '"' | first %}
@@ -45,7 +45,7 @@ layout: default
     {% endif %}
 
     <section class="newsroom-featured">
-      <a class="newsroom-featured-media" href="{{ o2_featured.url | relative_url }}" tabindex="-1" aria-hidden="true">
+      <a class="newsroom-featured-media{% if o2_featured.header_logo %} newsroom-radar-media{% endif %}" href="{{ o2_featured.url | relative_url }}" tabindex="-1" aria-hidden="true">
         {% if o2_img != "" %}
           <img src="{{ o2_img }}" alt="" loading="lazy">
         {% else %}
