@@ -12,9 +12,9 @@
   conteúdo já renderizado (post.content) com um split simples. Se o post não
   tiver nenhuma imagem, cai no placeholder discreto (.newsroom-fallback).
 {% endcomment %}
-{% assign o2_card_img = "" %}
+{% assign o2_card_img = include.post.header_logo | default: "" %}
 {% assign o2_card_after_tag = include.post.content | split: "<img " %}
-{% if o2_card_after_tag.size > 1 %}
+{% if o2_card_after_tag.size > 1 and o2_card_img == "" %}
   {% assign o2_card_src_split = o2_card_after_tag[1] | split: 'src="' %}
   {% if o2_card_src_split.size > 1 %}
     {% assign o2_card_img = o2_card_src_split[1] | split: '"' | first %}
@@ -22,7 +22,7 @@
 {% endif %}
 
 <article class="newsroom-card">
-  <a class="newsroom-card-media" href="{{ include.post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+  <a class="newsroom-card-media{% if include.post.header_logo %} newsroom-radar-media{% endif %}" href="{{ include.post.url | relative_url }}" tabindex="-1" aria-hidden="true">
     {% if o2_card_img != "" %}
       <img src="{{ o2_card_img }}" alt="" loading="lazy">
     {% else %}
