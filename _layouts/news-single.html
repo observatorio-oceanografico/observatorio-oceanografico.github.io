@@ -77,7 +77,7 @@ layout: default
   {% endif %}
 {% endif %}
 
-{% if o2_hero_img == "" %}
+{% if o2_hero_img == "" and page.header_logo == nil %}
   {% comment %} Fallback: post sem o wrapper <p align="center">. Localiza a primeira <img> solta no conteúdo; usada como hero, mas não é removida do corpo (ver limitação acima). {% endcomment %}
   {% assign o2_img_split = content | split: "<img " %}
   {% if o2_img_split.size > 1 %}
@@ -129,7 +129,10 @@ layout: default
   <a class="newsroom-back" href="{{ o2_back_url | relative_url }}">{{ o2_back_label }}</a>
 
   <article class="newsroom-article">
-    <header class="newsroom-article-header">
+    <header class="newsroom-article-header{% if page.header_logo %} newsroom-header-with-logo{% endif %}">
+      {% if page.header_logo %}
+        <img class="newsroom-header-logo" src="{{ page.header_logo | relative_url }}" alt="{{ page.header_logo_alt | default: 'Logotipo institutional' | escape }}">
+      {% endif %}
       {% if page.categories.size > 0 %}
         <div class="newsroom-badges">
           {% for cat in page.categories limit: 3 %}
